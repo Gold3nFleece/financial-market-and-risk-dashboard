@@ -1,4 +1,5 @@
+from .data import getData
+
 def main() -> None:
-    print("Hello from financial-market-and-risk-dashboard!")
-if __name__ == "__main__":
-    main()
+        data = getData();
+        print(data.shape)
