@@ -2,4 +2,4 @@ from .data import getData
 
 def main() -> None:
         data = getData();
-        print(data.shape)
+        print(data.head())
